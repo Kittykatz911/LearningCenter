@@ -104,3 +104,127 @@ footer a {
 footer a:hover {
     text-decoration: underline;
 }
+
+.login-page {
+    color: #29231f;
+    background:
+        radial-gradient(ellipse at top, rgba(220, 20, 60, 0.08), transparent 55%),
+        #fff2e6;
+}
+
+.login-page .login-card {
+    box-sizing: border-box;
+    display: block;
+    width: min(100%, 440px);
+    min-height: 0;
+    padding: 48px;
+    border: 1px solid rgba(95, 62, 48, 0.1);
+    border-radius: 20px;
+    box-shadow: 0 20px 55px rgba(79, 45, 31, 0.12);
+}
+
+.login-heading {
+    margin-bottom: 32px;
+    text-align: center;
+}
+
+.login-page .login-card h1 {
+    position: static;
+    margin: 0 0 10px;
+    color: #29231f;
+    font: 32px 'Poppins-semiBold', sans-serif;
+}
+
+.login-eyebrow {
+    margin: 0 0 12px;
+    color: #b51c38;
+    font: 12px 'Lato', sans-serif;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+}
+
+.login-intro {
+    margin: 0;
+    color: #766b64;
+    font: 16px/1.5 'Lato', sans-serif;
+}
+
+#loginForm {
+    align-items: stretch;
+    gap: 20px;
+}
+
+.login-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.login-page .login-field label {
+    padding: 0;
+    color: #403832;
+    font: 14px 'Lato', sans-serif;
+    font-weight: 700;
+}
+
+.login-page .login-field input {
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 48px;
+    margin: 0;
+    padding: 0 14px;
+    border: 1px solid #e3d8cf;
+    border-radius: 9px;
+    outline: none;
+    background-color: #fffdfa;
+    color: #29231f;
+    font: 16px 'Lato', sans-serif;
+    transition: border-color 160ms ease, box-shadow 160ms ease;
+}
+
+.login-page .login-field input::placeholder {
+    color: #a39890;
+}
+
+.login-page .login-field input:focus {
+    border-color: #dc143c;
+    box-shadow: 0 0 0 3px rgba(220, 20, 60, 0.12);
+}
+
+.login-page #loginForm button {
+    width: 100%;
+    min-height: 48px;
+    margin: 4px 0 0;
+    border-radius: 9px;
+    background-color: #dc143c;
+    font: 16px 'Lato', sans-serif;
+    font-weight: 700;
+    transition: background-color 160ms ease, transform 160ms ease;
+}
+
+.login-page #loginForm button:hover {
+    background-color: #b51c38;
+    transform: translateY(-1px);
+}
+
+.login-page #loginForm button:focus-visible,
+.login-page footer a:focus-visible {
+    outline: 3px solid rgba(220, 20, 60, 0.35);
+    outline-offset: 3px;
+}
+
+.login-page footer {
+    color: #766b64;
+    font: 16px 'Lato', sans-serif;
+}
+
+.login-page footer a {
+    color: #b51c38;
+    font-weight: 700;
+}
+
+@media (max-width: 480px) {
+    .login-page .login-card {
+        padding: 36px 24px;
+    }
+}
