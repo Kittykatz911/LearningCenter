@@ -6,9 +6,10 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0">
     <link rel="stylesheet" href="/src/CSS/main.css">
     <link rel="stylesheet" href="/src/CSS/home.css">
+    <link rel="stylesheet" href="/src/CSS/courses.css">
   <title>Courses</title>
 </head>
-<body>
+<body class="courses-page">
 <div id="menuWrapper">
         <button type="button" id="menuButton"><span class="material-symbols-outlined"
                 id="menuIcon">menu</span></button>
@@ -64,22 +65,120 @@
         </div>
     </div>
 
-    <div class="content">
-        <header>
-            <h1>Courses</h1>
-          </header>
-          <main>
-            <section>
-              <h2>Available Courses</h2>
-              <ul>
-                <li>HTML5 Fundamentals</li>
-                <li>CSS3 Essentials</li>
-                <li>JavaScript Basics</li>
-              </ul>
-            </section>
-          </main>
-    </div>
+    <main class="content courses-content">
+        <header class="courses-header">
+            <p class="courses-eyebrow">LEARN WITH PURPOSE</p>
+            <h1>Courses for every step<span>.</span></h1>
+            <p class="courses-intro">Explore thoughtful, age-appropriate learning from kindergarten through grade 12.</p>
+        </header>
 
+        <nav class="grade-navigation" aria-label="Filter courses by grade">
+            <label for="grade-level">Browse by grade level</label>
+            <div class="grade-select-wrap">
+                <span class="material-symbols-outlined" aria-hidden="true">school</span>
+                <select id="grade-level" name="grade-level">
+                    <option value="all">All grade levels</option>
+                    <option value="k">Kindergarten</option>
+                    <option value="1">Grade 1</option>
+                    <option value="2">Grade 2</option>
+                    <option value="3">Grade 3</option>
+                    <option value="4">Grade 4</option>
+                    <option value="5">Grade 5</option>
+                    <option value="6">Grade 6</option>
+                    <option value="7">Grade 7</option>
+                    <option value="8">Grade 8</option>
+                    <option value="9">Grade 9</option>
+                    <option value="10">Grade 10</option>
+                    <option value="11">Grade 11</option>
+                    <option value="12">Grade 12</option>
+                </select>
+                <span class="material-symbols-outlined grade-select-arrow" aria-hidden="true">expand_more</span>
+            </div>
+            <p id="course-count" class="course-count" aria-live="polite">Showing courses for all grade levels</p>
+        </nav>
+
+        <section class="course-grid" id="course-list" aria-label="Available courses">
+            <article class="course-card" data-grade="k">
+                <div class="course-card-top"><span class="course-grade">KINDERGARTEN</span><span class="material-symbols-outlined course-icon icon-rose" aria-hidden="true">draw</span></div>
+                <h2>Little Learners: Letters &amp; Sounds</h2>
+                <p>Build early literacy through playful letter recognition, rhymes, and first sounds.</p>
+                <span class="course-subject">Early literacy</span>
+            </article>
+            <article class="course-card" data-grade="1">
+                <div class="course-card-top"><span class="course-grade">GRADE 1</span><span class="material-symbols-outlined course-icon icon-peach" aria-hidden="true">menu_book</span></div>
+                <h2>Reading Detectives</h2>
+                <p>Practice decoding, sight words, and making meaning from short stories.</p>
+                <span class="course-subject">Reading</span>
+            </article>
+            <article class="course-card" data-grade="2">
+                <div class="course-card-top"><span class="course-grade">GRADE 2</span><span class="material-symbols-outlined course-icon icon-gold" aria-hidden="true">calculate</span></div>
+                <h2>Math Around Us</h2>
+                <p>Explore addition, subtraction, and place value through everyday problems.</p>
+                <span class="course-subject">Mathematics</span>
+            </article>
+            <article class="course-card" data-grade="3">
+                <div class="course-card-top"><span class="course-grade">GRADE 3</span><span class="material-symbols-outlined course-icon icon-sage" aria-hidden="true">science</span></div>
+                <h2>Curious Minds: Life Science</h2>
+                <p>Discover habitats, life cycles, and how living things depend on one another.</p>
+                <span class="course-subject">Science</span>
+            </article>
+            <article class="course-card" data-grade="4">
+                <div class="course-card-top"><span class="course-grade">GRADE 4</span><span class="material-symbols-outlined course-icon icon-rose" aria-hidden="true">edit_note</span></div>
+                <h2>Writers’ Workshop</h2>
+                <p>Plan, draft, and revise clear paragraphs with stronger vocabulary and detail.</p>
+                <span class="course-subject">Writing</span>
+            </article>
+            <article class="course-card" data-grade="5">
+                <div class="course-card-top"><span class="course-grade">GRADE 5</span><span class="material-symbols-outlined course-icon icon-peach" aria-hidden="true">public</span></div>
+                <h2>Our Changing Earth</h2>
+                <p>Investigate landforms, weather patterns, and the water cycle with evidence.</p>
+                <span class="course-subject">Earth science</span>
+            </article>
+            <article class="course-card" data-grade="6">
+                <div class="course-card-top"><span class="course-grade">GRADE 6</span><span class="material-symbols-outlined course-icon icon-gold" aria-hidden="true">functions</span></div>
+                <h2>Fractions to Ratios</h2>
+                <p>Connect fraction concepts to ratios, rates, and practical problem-solving.</p>
+                <span class="course-subject">Mathematics</span>
+            </article>
+            <article class="course-card" data-grade="7">
+                <div class="course-card-top"><span class="course-grade">GRADE 7</span><span class="material-symbols-outlined course-icon icon-sage" aria-hidden="true">psychology</span></div>
+                <h2>Stories &amp; Perspectives</h2>
+                <p>Analyze character, theme, and point of view across diverse short fiction.</p>
+                <span class="course-subject">Language arts</span>
+            </article>
+            <article class="course-card" data-grade="8">
+                <div class="course-card-top"><span class="course-grade">GRADE 8</span><span class="material-symbols-outlined course-icon icon-rose" aria-hidden="true">bolt</span></div>
+                <h2>Forces in Motion</h2>
+                <p>Use experiments and models to understand motion, forces, and energy transfer.</p>
+                <span class="course-subject">Physical science</span>
+            </article>
+            <article class="course-card" data-grade="9">
+                <div class="course-card-top"><span class="course-grade">GRADE 9</span><span class="material-symbols-outlined course-icon icon-peach" aria-hidden="true">history_edu</span></div>
+                <h2>World History: Making Connections</h2>
+                <p>Examine how geography, culture, and trade shaped early civilizations.</p>
+                <span class="course-subject">History</span>
+            </article>
+            <article class="course-card" data-grade="10">
+                <div class="course-card-top"><span class="course-grade">GRADE 10</span><span class="material-symbols-outlined course-icon icon-gold" aria-hidden="true">biotech</span></div>
+                <h2>Foundations of Biology</h2>
+                <p>Study cells, genetics, and ecosystems while developing scientific reasoning.</p>
+                <span class="course-subject">Biology</span>
+            </article>
+            <article class="course-card" data-grade="11">
+                <div class="course-card-top"><span class="course-grade">GRADE 11</span><span class="material-symbols-outlined course-icon icon-sage" aria-hidden="true">monitoring</span></div>
+                <h2>Data, Models &amp; Statistics</h2>
+                <p>Interpret data, compare distributions, and use statistical models thoughtfully.</p>
+                <span class="course-subject">Mathematics</span>
+            </article>
+            <article class="course-card" data-grade="12">
+                <div class="course-card-top"><span class="course-grade">GRADE 12</span><span class="material-symbols-outlined course-icon icon-rose" aria-hidden="true">forum</span></div>
+                <h2>Ideas into Arguments</h2>
+                <p>Research a question, evaluate sources, and craft a persuasive, evidence-based argument.</p>
+                <span class="course-subject">Advanced writing</span>
+            </article>
+        </section>
+    </main>
     <script type="module" src="/src/ts/navBar.ts"></script>
+    <script type="module" src="/src/ts/courses.ts"></script>
 </body>
 </html>
